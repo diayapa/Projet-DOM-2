@@ -1,0 +1,30 @@
+/* Centrage du conteneur */
+.container {
+    text-align: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+/* Boîte de couleur */
+#color-box {
+    width: 200px;
+    height: 200px;
+    background-color: #3498db; /* Couleur initiale */
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* Bouton */
+#change-color-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#change-color-btn:hover {
+    background-color: #27ae60;
+}
